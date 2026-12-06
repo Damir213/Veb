@@ -1,0 +1,341 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #172b4d;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+.header {
+    background-color: #102344;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo span,
+.footer span {
+    color: #20d6c2;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+}
+
+.menu a:hover {
+    color: #20d6c2;
+}
+
+
+.hero {
+    background-color: #102344;
+    color: white;
+    padding: 75px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1.2;
+}
+
+.small-title {
+    color: #20d6c2;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text > p:not(.small-title) {
+    color: #d0d9e8;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #20d6c2;
+    color: #102344;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: white;
+}
+
+.hero-picture {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.picture-content {
+    width: 100%;
+    max-width: 380px;
+    min-height: 280px;
+    padding: 30px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #20d6c2, #3975d7);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.big-icon {
+    font-size: 75px;
+    margin-bottom: 15px;
+}
+
+
+.directions-section,
+.about {
+    padding: 70px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.section-title > p:last-child {
+    color: #687991;
+}
+
+
+.directions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #10234415;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+
+    
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 220px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-icon {
+    font-size: 42px;
+}
+
+.card h3 {
+    font-size: 21px;
+}
+
+.card p {
+    color: #687991;
+    flex-grow: 1;
+}
+
+.card-button {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: #102344;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 7px;
+}
+
+.card-button:hover {
+    background-color: #20bfae;
+    color: #102344;
+}
+
+
+.advantages {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.advantage {
+    flex: 1 1 220px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px #10234415;
+}
+
+.advantage-icon {
+    font-size: 42px;
+}
+
+.advantage h3 {
+    margin: 10px 0;
+}
+
+.advantage p {
+    color: #687991;
+}
+
+
+.footer {
+    background-color: #102344;
+    color: white;
+    padding: 40px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.footer h2 {
+    margin-bottom: 8px;
+}
+
+.contacts p,
+.copyright {
+    color: #d0d9e8;
+}
+
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .header {
+        padding: 20px 5%;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-picture {
+        width: 100%;
+    }
+
+    .directions-section,
+    .about {
+        padding: 60px 5%;
+    }
+}
+
+
+@media (max-width: 767px) {
+    .header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-picture {
+        width: 100%;
+    }
+
+    .picture-content {
+        min-height: 230px;
+    }
+
+    .directions-section,
+    .about {
+        padding: 50px 20px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .directions {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+        flex-basis: auto;
+    }
+
+    .card-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .advantages {
+        flex-direction: column;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 20px;
+    }
+}
